@@ -1,0 +1,14 @@
+Hospital Management System
+
+Project Description:
+The Hospital Management System is a GUI-based application developed using Python and Tkinter. It helps manage hospital operations such as patient registration, doctor information, and appointment scheduling.
+
+Modules:
+1. Patient Management
+2. Doctor Management
+3. Appointment Management
+
+Technologies Used:
+- Python
+- Tkinter
+- SQLite3
